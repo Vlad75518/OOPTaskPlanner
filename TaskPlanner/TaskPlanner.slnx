@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TaskPlanner.BLL/TaskPlanner.BLL.csproj" />
+  <Project Path="TaskPlanner.DAL/TaskPlanner.DAL.csproj" />
+  <Project Path="TaskPlanner.Domain/TaskPlanner.Domain.csproj" />
+  <Project Path="TaskPlanner.PL/TaskPlanner.PL.csproj" />
+  <Project Path="TaskPlanner.Tests/TaskPlanner.Tests.csproj" Id="815e5871-ce61-46b4-9fbb-e3dadfacec28" />
+</Solution>

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "TaskPlanner.DAL/1.0.0": {
+        "dependencies": {
+          "TaskPlanner.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TaskPlanner.DAL.dll": {}
+        }
+      },
+      "TaskPlanner.Domain/1.0.0": {
+        "runtime": {
+          "TaskPlanner.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TaskPlanner.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TaskPlanner.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

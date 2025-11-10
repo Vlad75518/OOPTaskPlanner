@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\bin\Debug\net9.0\TaskPlanner.DAL.deps.json
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\bin\Debug\net9.0\TaskPlanner.DAL.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\bin\Debug\net9.0\TaskPlanner.DAL.pdb
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\bin\Debug\net9.0\TaskPlanner.Domain.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\bin\Debug\net9.0\TaskPlanner.Domain.pdb
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.AssemblyInfo.cs
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlan.3C03A06B.Up2Date
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\refint\TaskPlanner.DAL.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\TaskPlanner.DAL.pdb
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.DAL\obj\Debug\net9.0\ref\TaskPlanner.DAL.dll

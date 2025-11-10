@@ -1,0 +1,17 @@
+﻿<Project Sdk="MSTest.Sdk/4.0.0-preview.25465.3">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseVSTest>true</UseVSTest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskPlanner.BLL\TaskPlanner.BLL.csproj" />
+    <ProjectReference Include="..\TaskPlanner.DAL\TaskPlanner.DAL.csproj" />
+    <ProjectReference Include="..\TaskPlanner.Domain\TaskPlanner.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

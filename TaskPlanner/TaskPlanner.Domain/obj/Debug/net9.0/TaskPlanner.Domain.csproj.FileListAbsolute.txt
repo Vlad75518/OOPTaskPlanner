@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\bin\Debug\net9.0\TaskPlanner.Domain.deps.json
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\bin\Debug\net9.0\TaskPlanner.Domain.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\bin\Debug\net9.0\TaskPlanner.Domain.pdb
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\TaskPlanner.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\TaskPlanner.Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\TaskPlanner.Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\TaskPlanner.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\TaskPlanner.Domain.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\refint\TaskPlanner.Domain.dll
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\TaskPlanner.Domain.pdb
+C:\Users\User\Desktop\OOPLabs\TaskPlanner\TaskPlanner.Domain\obj\Debug\net9.0\ref\TaskPlanner.Domain.dll
